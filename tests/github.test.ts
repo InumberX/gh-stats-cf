@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
-import type { GitHubError } from '~/fetchers/github'
 import { graphqlRequest } from '~/fetchers/github'
+import type { GitHubError } from '~/fetchers/github'
 
 type FetchMock = ReturnType<typeof vi.fn>
 
