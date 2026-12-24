@@ -29,8 +29,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
-    "oxfmt": "^0.75.0",
-    "oxlint": "^1.90.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2",
     "wrangler": "^4.156.1"
